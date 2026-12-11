@@ -2,11 +2,37 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "OpenNeuro EEG Dataset",
+  "description": "EEG recordings from 35 stroke patients, with left- or right-sided paralysis, and 5 control subjects. Each participant performed up to 16 leg and arm movements, either attempting the movement (motor execution) or only thinking about it (deep/imagined). Each trial lasted 10 seconds and was recorded from 25 channels placed according to the 10-20 system. The data are organized in BIDS format with event onsets, channel information, and a coordinate system file.",
+  "methods_description": "EEG was recorded from 25 channels in the 10-20 configuration. Subjects performed leg and arm movement commands under two conditions: motor execution and imagined (deep) movement. Each trial was repeated up to 6 times with 10 seconds allowed per task. Recordings were compiled into EDF files, with movement onsets listed in the events TSV/JSON files. A 10-second window from each onset was taken as that movement's EEG data.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
     "Vedat TOPUZ": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Stroke",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
+    },
+    {
+      "term": "Paralysis",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010243"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "motor execution"
+    },
+    {
+      "term": "stroke rehabilitation"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds007801.v1.0.0",
@@ -25,10 +51,10 @@
     }
   ],
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "3.55 GB (81 files)"
   ],
@@ -39,32 +65,6 @@
     ".md",
     ".tsv",
     ".yml"
-  ],
-  "description": "This dataset contains 40 EEG recordings from 35 stroke patients and 5 control subjects, collected during motor execution and motor imagery (\"deep thinking\") of leg and arm movements. Patients are grouped by left-sided or right-sided paralysis. Recordings used 25 channels placed according to the 10-20 system. Movement onsets are provided in the events files, and each movement is followed by a 10-second recording window.",
-  "methods_description": "Each subject performed 16 different movements, either attempting the movement (Motor) or only thinking about it (Deep). Tasks were repeated up to 6 times with 10 seconds allowed per task. EEG was recorded from 25 channels in the 10-20 configuration and saved as EDF files. Movement onset times are given in the events TSV/JSON files. The data were converted to BIDS using MATLAB.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Stroke",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
-    },
-    {
-      "term": "motor imagery"
-    },
-    {
-      "term": "Paralysis",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D010243"
-    },
-    {
-      "term": "motor execution"
-    },
-    {
-      "term": "brain-computer interface"
-    }
   ],
   "source_hash": "abc0094949e2f2d26222e05b8467b477fa615bfc8b65350b48e351c144c12262"
 }
