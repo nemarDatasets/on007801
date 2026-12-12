@@ -1,27 +1,70 @@
 {
   "version": "2.0",
-  "dataset_id": "on007801",
-  "source": "openneuro",
-  "source_id": "ds007801",
+  "pipeline_stage": "validated",
   "title": "OpenNeuro EEG Dataset",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
     "Vedat TOPUZ": {}
   },
-  "license": "CC0",
-  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds007801.v1.0.0",
       "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on007801",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on007801",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.8.0",
-  "recording_modality": [
+  "resource_type_general": "Dataset",
+  "modalities": [
     "eeg"
   ],
-  "datatypes": [
-    "eeg"
-  ]
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "3.55 GB (81 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".json",
+    ".jsonl",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "This dataset contains 40 EEG recordings from 35 stroke patients and 5 control subjects, collected during attempted and imagined limb movements. Participants performed a set of leg and arm movements either as actual motor attempts or as deep (thinking-only) imagery, with up to 6 repetitions of 10 seconds each. Patients are grouped by left-sided or right-sided paralysis, and the data are provided in BIDS format with EDF files and event annotations.",
+  "methods_description": "EEG was recorded from 25 channels placed according to the 10-20 system. Each subject performed 16 movement commands under two conditions, 'Deep' (thinking only) and 'Motor' (attempted execution), with up to 6 repetitions and 10 seconds allowed per task. Recordings for each condition were compiled into separate EDF files, and movement onsets are given in the events TSV/JSON files. A 10-second window from each onset was taken as that movement's EEG data.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Stroke",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
+    },
+    {
+      "term": "Paralysis",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010243"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "movement execution"
+    },
+    {
+      "term": "stroke rehabilitation"
+    }
+  ],
+  "source_hash": "abc0094949e2f2d26222e05b8467b477fa615bfc8b65350b48e351c144c12262"
 }
